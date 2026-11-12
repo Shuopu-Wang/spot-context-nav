@@ -118,12 +118,13 @@ Then open http://127.0.0.1:8080/
 ## UI usage
 
 1. Confirm camera / odom / tf readiness in the status bar.
-2. **Capture / freeze** a frame (stores RGB + depth + intrinsics + capture-time TF).
+2. **Capture / freeze** a frame (stores RGB + depth + intrinsics + capture-time TF). A **metric floor grid** is drawn on the image by default (0.5 m cells / 1 m majors) using camera height from TF + intrinsics — toggle with **Hide/Show floor grid**.
 3. Click ordered waypoints or switch to **Draw path**.
-4. **Project preview** — rejected points show statuses (`invalid_depth`, `not_floor`, `gap`, …).
-5. **Arm** (dry-run soft-arm, or live if execute launch).
-6. **Execute** — UI heartbeats every 400 ms; closing the tab / heartbeat loss stops and disarms.
-7. **Stop / disarm** cancels immediately.
+4. **Project preview** — rejected points show statuses (`invalid_depth`, `not_floor`, `gap`, …). With the floor grid on, the accepted path is also reprojected onto the image (S→G).
+5. Check the **top-down odom** panel (right of the camera): projected path, goal + tolerance circle, live robot pose, driven trail, and goal error (`dist` / robot-frame `fwd`/`left`). Gray triangle = pose at capture; cyan = live robot. Large `path[0]−capture_pose` usually means projection/TF bias; large final `error` with a good trail usually means follower stop / tolerance.
+6. **Arm** (dry-run soft-arm, or live if execute launch).
+7. **Execute** — UI heartbeats every 400 ms; closing the tab / heartbeat loss stops and disarms. Trail resets at execute so you see this run.
+8. **Stop / disarm** cancels immediately.
 
 ## Topics / frames
 
@@ -132,6 +133,10 @@ Then open http://127.0.0.1:8080/
 | `/image_path_nav/path` | `nav_msgs/Path` | Projected route in `odom` |
 | `/image_path_nav/projection_markers` | `visualization_msgs/MarkerArray` | RViz |
 | `/image_path_nav/status` | `image_path_nav/ExecutionStatus` | Combined readiness |
+| `GET /api/odom_view` | JSON | Top-down debug: robot, path, goal, trail, goal error |
+| `GET /api/floor_grid.jpg` | JPEG | Capture RGB + projected metric floor grid (+ path if projected, + planner trajectory) |
+| `GET /api/live_grid.jpg` | JPEG | Live RGB + floor grid + projected path + planner trajectory (used by the live view while the floor grid is on) |
+| `/trajectory`, `/carrot` (sub) | `nav_msgs/Path` | graph_navigation plan + carrot, drawn magenta / orange on the grid. In ENML `map` frame, placed in `odom` via `/localization` (`amrl_msgs/Localization2DMsg`) + odometry at the same stamp |
 | `/image_path_nav/cmd_vel_dryrun` | `geometry_msgs/Twist` | Always safe to watch |
 | `/cmd_vel` | `geometry_msgs/Twist` | Live only if `allow_cmd_vel:=true` and armed |
 | `/image_path_follower/cancel` | `std_msgs/Empty` | Stop + disarm |
@@ -139,6 +144,35 @@ Then open http://127.0.0.1:8080/
 | `/image_path_follower/ui_heartbeat` | `std_msgs/Bool` | UI liveness |
 
 Frames: path in `odom`; camera optical `zed2i_left_camera_optical_frame`.
+
+### How the capture pose is computed (`camera_pose_source: odom`)
+
+The camera pose at capture is **not** read from TF `odom -> optical`. It is
+composed from:
+
+1. robot `x, y, yaw` from `odom_topic` (`/odometry/filtered`), interpolated at
+   the image stamp. This is the same source the follower drives on, so the
+   projected path and the follower share one frame.
+2. the static mount TF `base_link -> zed2i_left_camera_optical_frame` (URDF).
+3. a RANSAC floor-plane fit on the captured depth. It replaces the mount's
+   height/roll/pitch with measured values, so the floor is exactly `z = 0`.
+   The URDF mount args are often left at 0. The fit is shown on the grid
+   overlay and in the capture log.
+
+Why: when the ZED runs with positional tracking TF enabled, `/zed2i/zed_node`
+and the Jackal EKF both broadcast `odom -> base_link`. TF then flips between
+two unrelated odom frames (ZED VO drifted to z≈4.5 m, about 10 m XY off,
+about 33° yaw off). That produced the "floor_z=3–4 m" grid and paths followed
+in the wrong place. The UI status bar now shows a warning when this conflict
+is detected. Still fix it at the source by launching the ZED with
+`pos_tracking/publish_tf:=false` and `pos_tracking/publish_map_tf:=false`,
+or use `launch/zed2i_for_image_path.launch`.
+
+**Odom yaw drift:** the EKF integrates IMU gyro bias even when parked
+(measured ≈0.15°/s). With `reanchor_on_execute: true`, if wheel odometry shows
+no motion between Capture and Execute, the path is re-anchored to the current
+pose so that drift does not rotate it. Re-capture if you drive the robot
+between Capture and Execute.
 
 Verified mux (this robot):
 

@@ -97,13 +97,30 @@ class PurePursuitFollower:
         return total
 
     def _advance_waypoints(self, x: float, y: float) -> None:
+        """Advance past intermediate waypoints that are reached OR passed.
+
+        Requiring the robot to come within goal_tolerance of every intermediate
+        waypoint makes it turn around (forward-only rotate-in-place) whenever
+        it passes one with a small lateral offset. A waypoint counts as passed
+        when the robot is beyond the perpendicular through it (along the next
+        segment) and reasonably close to it.
+        """
         cfg = self.config
+        pass_radius = max(cfg.lookahead_m * 1.5, cfg.goal_tolerance_m * 3.0)
         while self.state.waypoint_index < len(self.waypoints) - 1:
-            wx, wy = self.waypoints[self.state.waypoint_index]
-            if math.hypot(wx - x, wy - y) <= cfg.goal_tolerance_m:
+            i = self.state.waypoint_index
+            wx, wy = self.waypoints[i]
+            nx, ny = self.waypoints[i + 1]
+            dist = math.hypot(wx - x, wy - y)
+            if dist <= cfg.goal_tolerance_m:
                 self.state.waypoint_index += 1
-            else:
-                break
+                continue
+            sx, sy = nx - wx, ny - wy
+            passed = (x - wx) * sx + (y - wy) * sy >= 0.0
+            if passed and dist <= pass_radius:
+                self.state.waypoint_index += 1
+                continue
+            break
 
     def _lookahead_point(self, x: float, y: float) -> Tuple[float, float]:
         cfg = self.config
@@ -203,8 +220,11 @@ class PurePursuitFollower:
         dx = lx - x
         dy = ly - y
         local_y = -math.sin(yaw) * dx + math.cos(yaw) * dy
-        lookahead = max(cfg.lookahead_m, 1e-3)
-        curvature = 2.0 * local_y / (lookahead * lookahead)
+        # Use the actual distance to the pursuit point. Near the goal it is
+        # shorter than lookahead_m; dividing by the configured lookahead there
+        # under-steers and the robot drifts past the goal circle.
+        dist_sq = max(dx * dx + dy * dy, 0.05 * 0.05)
+        curvature = 2.0 * local_y / dist_sq
         w = speed * curvature
         w = max(-cfg.max_angular_speed_rps, min(cfg.max_angular_speed_rps, w))
 

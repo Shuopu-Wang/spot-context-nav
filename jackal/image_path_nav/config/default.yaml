@@ -6,13 +6,33 @@ depth_topic: /zed2i/zed_node/depth/depth_registered
 camera_info_topic: /zed2i/zed_node/rgb/camera_info
 optical_frame: ''   # empty -> use image header frame_id
 path_frame: odom
+# Camera pose at capture time.
+#   odom: odom_topic pose (same source the follower drives on) + static
+#         base_frame->optical mount TF. Robust to another node (e.g. ZED
+#         positional tracking) also broadcasting odom->base_link.
+#   tf:   full TF lookup path_frame<-optical (legacy).
+camera_pose_source: odom
+# Fit the floor plane from capture depth and use it to correct the mount's
+# height/roll/pitch (URDF zed mount args are often left at 0).
+use_floor_plane_fit: true
+floor_fit_max_tilt_deg: 25.0
+max_capture_pose_gap_s: 0.3
+# The Jackal EKF integrates IMU gyro bias into yaw even when parked (measured
+# ~0.15 deg/s). If wheel odometry shows no motion between Capture and Execute,
+# re-anchor the path to the current pose so that drift does not rotate it.
+reanchor_on_execute: true
+reanchor_max_yaw_deg: 20.0
+stationary_odom_topic: /jackal_velocity_controller/odom
 
 # Projection
 min_depth_m: 0.3
 max_depth_m: 8.0
-floor_z_tolerance_m: 0.35
+# Floor is measured (z=0 after plane fit), so clicks on objects are rejected.
+floor_z_tolerance_m: 0.2
 max_gap_m: 2.5
 resample_spacing_m: 0.15
+# Median depth over a (2N+1)^2 patch around each click (0 = raw single pixel).
+depth_window_px: 3
 require_all_valid: false
 
 # Follower (conservative)
@@ -53,3 +73,20 @@ deadman_hint: 'Spektrum D-switch in AUTONOMOUS'
 web_host: 127.0.0.1
 web_port: 8080
 jpeg_quality: 80
+# Top-down odom debug view
+base_frame: base_link
+odom_trail_maxlen: 800
+
+# Metric floor grid projected onto the frozen camera image (intrinsics + capture TF)
+floor_grid_half_extent_m: 5.0
+floor_grid_spacing_m: 0.5
+floor_grid_major_every_m: 1.0
+
+# External planner overlay (graph_navigation from ut_jackal autonomy.launch).
+# /trajectory and /carrot are in ENML's "map" frame (NOT TF 'map'); they are
+# placed in path_frame using /localization + odometry at the same stamp, then
+# drawn on the floor grid (capture and live views). Empty topic disables.
+planner_path_topic: /trajectory
+planner_carrot_topic: /carrot
+planner_localization_topic: /localization
+planner_path_timeout_s: 2.0

@@ -65,18 +65,75 @@ main {
 @media (max-width: 900px) {
   main { grid-template-columns: 1fr; }
 }
+.viewports {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  align-content: start;
+}
+@media (max-width: 1100px) {
+  .viewports { grid-template-columns: 1fr; }
+}
+/* During execute: focus top-down debug view */
+.viewports.focus-odom {
+  grid-template-columns: 1fr;
+}
+.viewports.focus-odom .camera-viewport {
+  display: none;
+}
+.viewports.focus-odom .odom-viewport {
+  outline: 1px solid #2a4a66;
+}
+.viewports.focus-odom #odomCanvas {
+  min-height: 420px;
+}
 .viewport {
   background: #0b0d10;
   border-radius: 8px;
   padding: 0.75rem;
 }
-#canvas {
+.viewport-label {
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.viewport-label .view-toggle {
+  margin-top: 0;
+  text-transform: none;
+  letter-spacing: 0;
+}
+#canvas,
+#odomCanvas {
   width: 100%;
   height: auto;
   background: #000;
-  cursor: crosshair;
   display: block;
   border-radius: 4px;
+}
+#canvas { cursor: crosshair; }
+#odomCanvas { cursor: default; background: #0a1018; }
+.odom-meta {
+  margin-top: 0.55rem;
+  font-family: "IBM Plex Mono", "Consolas", monospace;
+  font-size: 0.78rem;
+  color: #c5d0db;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+.odom-meta .ok { color: var(--ok); }
+.odom-meta .bad { color: var(--bad); }
+.odom-meta .warn { color: var(--warn); }
+button.compact {
+  margin-top: 0.55rem;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.78rem;
+  width: auto;
 }
 .hint {
   color: var(--muted);

@@ -20,19 +20,34 @@
     <span id="sArmed">armed: —</span>
     <span id="sDeadman">deadman: —</span>
     <span id="sState">state: —</span>
+    <span id="sWarn" hidden></span>
   </section>
   <p class="deadman-banner" id="deadmanBanner">Live motion requires Spektrum <strong>D-switch in AUTONOMOUS</strong>. Flip out of autonomous to stop. Manual/teleop still overrides.</p>
 
   <main>
-    <div class="viewport">
-      <canvas id="canvas" width="480" height="270"></canvas>
-      <p class="hint">Freeze a frame, then click waypoints in order (or drag to draw). Path uses capture-time depth — not the live stream. <span id="depthHint">Green = usable depth, magenta = invalid (click green regions).</span></p>
+    <div class="viewports" id="viewports">
+      <div class="viewport camera-viewport" id="cameraViewport">
+        <div class="viewport-label">Camera (image plane)</div>
+        <canvas id="canvas" width="480" height="270"></canvas>
+        <p class="hint">Freeze a frame, then click waypoints in order (or drag to draw). Path uses capture-time depth — not the live stream. Floor grid uses camera height + intrinsics + capture TF (0.5 m cells, 1 m majors). <span id="depthHint">Green = usable depth, magenta = invalid (click green regions).</span></p>
+      </div>
+      <div class="viewport odom-viewport" id="odomViewport">
+        <div class="viewport-label">
+          <span>Top-down (<span id="odomFrame">odom</span>)</span>
+          <button type="button" id="btnShowCamera" class="secondary compact view-toggle" hidden>Show camera</button>
+        </div>
+        <canvas id="odomCanvas" width="640" height="480"></canvas>
+        <div class="odom-meta" id="odomMeta">Waiting for odometry…</div>
+        <p class="hint">Robot (cyan), path (blue), goal + tolerance (amber), driven trail (green), capture pose (gray). Use this to see goal XY error vs follower stop.</p>
+        <button id="btnClearTrail" class="secondary compact">Clear trail</button>
+      </div>
     </div>
 
     <aside>
       <div class="controls">
         <button id="btnLive" class="secondary">Show live</button>
         <button id="btnCapture">Capture / freeze</button>
+        <button id="btnFloorGrid" class="secondary">Hide floor grid</button>
         <button id="btnDepthValid" class="secondary">Show valid depth</button>
         <button id="btnClear" class="secondary">Clear path</button>
         <button id="btnProject">Project preview</button>
