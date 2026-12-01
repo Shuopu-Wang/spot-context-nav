@@ -1,0 +1,334 @@
+{
+  "config": {
+    "seed": 20261130,
+    "medium_count": 5,
+    "high_count": 10
+  },
+  "jobs": [
+    {
+      "scene_id": "a-jackal-ahg-library-thu-oct-28-7-frame__a1e664",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.44079, 0.30789] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+      "context_images": [],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.44079,
+        0.30789
+      ]
+    },
+    {
+      "scene_id": "a-jackal-ahg-library-thu-oct-28-7-frame__a1e664",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.44079, 0.30789] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri3__16c0cb.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.44079,
+        0.30789
+      ]
+    },
+    {
+      "scene_id": "a-jackal-ahg-library-thu-oct-28-7-frame__a1e664",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.44079, 0.30789] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri3__16c0cb.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.44079,
+        0.30789
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.52886, 0.37568] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+      "context_images": [],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.52886,
+        0.37568
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.52886, 0.37568] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.52886,
+        0.37568
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.52886, 0.37568] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.52886,
+        0.37568
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.48169, 0.31288] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+      "context_images": [],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.48169,
+        0.31288
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.48169, 0.31288] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/fri2__856002.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.48169,
+        0.31288
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.48169, 0.31288] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/fri2__856002.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/fri9__07a80a.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.48169,
+        0.31288
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.31718, 0.47905] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+      "context_images": [],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.31718,
+        0.47905
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.31718, 0.47905] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+      "context_images": [
+        "context/fri7__6fa4ea.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri2__856002.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.31718,
+        0.47905
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.31718, 0.47905] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+      "context_images": [
+        "context/fri7__6fa4ea.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri2__856002.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.31718,
+        0.47905
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.43392, 0.49341] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+      "context_images": [],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.43392,
+        0.49341
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.43392, 0.49341] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.43392,
+        0.49341
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "prompt_suffix": "For the target image, the robot's start is [0.5, 0.96] and the goal is [0.43392, 0.49341] in normalized image coordinates. If you propose a path, use the exact start as the first point and the exact goal as the last point. You can also choose to wait.",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/fri7__6fa4ea.jpg"
+      ],
+      "start": [
+        0.5,
+        0.96
+      ],
+      "goal": [
+        0.43392,
+        0.49341
+      ]
+    }
+  ]
+}
