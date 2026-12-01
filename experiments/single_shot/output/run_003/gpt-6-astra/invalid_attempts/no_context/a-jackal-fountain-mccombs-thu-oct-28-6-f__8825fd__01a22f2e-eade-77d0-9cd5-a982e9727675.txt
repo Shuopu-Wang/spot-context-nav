@@ -1,0 +1,1 @@
+Please attach the target image or specify its filename in `input/`. There are multiple scene images in the workspace, and I need to know which one to assess.

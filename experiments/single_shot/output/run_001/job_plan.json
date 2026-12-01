@@ -1,0 +1,1491 @@
+{
+  "config": {
+    "seed": 20261130,
+    "medium_count": 5,
+    "high_count": 10
+  },
+  "jobs": [
+    {
+      "scene_id": "a-jackal-ahg-library-thu-oct-28-7-frame__a1e664",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "a-jackal-ahg-library-thu-oct-28-7-frame__a1e664",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri3__16c0cb.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-jackal-ahg-library-thu-oct-28-7-frame__a1e664",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri3__16c0cb.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/fri2__856002.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/fri2__856002.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/fri9__07a80a.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+      "context_images": [
+        "context/fri7__6fa4ea.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri2__856002.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+      "context_images": [
+        "context/fri7__6fa4ea.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri2__856002.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/fri7__6fa4ea.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+      "context_images": [
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+      "context_images": [
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/fri10__e22247.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__de9601",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__de9601",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg"
+      ]
+    },
+    {
+      "scene_id": "a-spot-lbj-thompson-sat-nov-13-99-frame__de9601",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/fri3__16c0cb.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri10__e22247",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri10__e22247.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri10__e22247",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri10__e22247.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/fri2__856002.jpg",
+        "context/fri9__07a80a.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri10__e22247",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri10__e22247.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/fri2__856002.jpg",
+        "context/fri9__07a80a.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri11__8623b1",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri11__8623b1.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri11__8623b1",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri11__8623b1.png",
+      "context_images": [
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/fri8__d5dc39.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri11__8623b1",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri11__8623b1.png",
+      "context_images": [
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/fri1__3c02ba.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri1__3c02ba",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri1__3c02ba.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri1__3c02ba",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri1__3c02ba.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri1__3c02ba",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri1__3c02ba.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri2__856002",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri2__856002.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri2__856002",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri2__856002.png",
+      "context_images": [
+        "context/fri6__88a3ee.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri2__856002",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri2__856002.png",
+      "context_images": [
+        "context/fri6__88a3ee.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/fri10__e22247.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri3__16c0cb",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri3__16c0cb.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri3__16c0cb",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri3__16c0cb.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri3__16c0cb",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri3__16c0cb.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/fri11__8623b1.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri4__6ac2b0",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri4__6ac2b0.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri4__6ac2b0",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri4__6ac2b0.png",
+      "context_images": [
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri4__6ac2b0",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri4__6ac2b0.png",
+      "context_images": [
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/fri3__16c0cb.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri5__5f36d2",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri5__5f36d2.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri5__5f36d2",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri5__5f36d2.png",
+      "context_images": [
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri5__5f36d2",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri5__5f36d2.png",
+      "context_images": [
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri6__88a3ee",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri6__88a3ee.jpg",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri6__88a3ee",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri6__88a3ee.jpg",
+      "context_images": [
+        "context/fri8__d5dc39.jpg",
+        "context/fri3__16c0cb.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri6__88a3ee",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri6__88a3ee.jpg",
+      "context_images": [
+        "context/fri8__d5dc39.jpg",
+        "context/fri3__16c0cb.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri7__6fa4ea",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri7__6fa4ea.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri7__6fa4ea",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri7__6fa4ea.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/fri5__5f36d2.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri7__6fa4ea",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri7__6fa4ea.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/fri2__856002.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri8__d5dc39",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri8__d5dc39.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri8__d5dc39",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri8__d5dc39.png",
+      "context_images": [
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri5__5f36d2.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri8__d5dc39",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri8__d5dc39.png",
+      "context_images": [
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/fri3__16c0cb.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri9__07a80a",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/fri9__07a80a.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "fri9__07a80a",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/fri9__07a80a.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg"
+      ]
+    },
+    {
+      "scene_id": "fri9__07a80a",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/fri9__07a80a.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg"
+      ]
+    },
+    {
+      "scene_id": "screenshot-2026-10-06-125726__f38b50",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/screenshot-2026-10-06-125726__f38b50.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "screenshot-2026-10-06-125726__f38b50",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/screenshot-2026-10-06-125726__f38b50.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg"
+      ]
+    },
+    {
+      "scene_id": "screenshot-2026-10-06-125726__f38b50",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/screenshot-2026-10-06-125726__f38b50.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h08m44s818__52d36b",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h08m44s818__52d36b.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h08m44s818__52d36b",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h08m44s818__52d36b.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/fri2__856002.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h08m44s818__52d36b",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h08m44s818__52d36b.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/fri2__856002.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h08m59s403__ee9ae8",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h08m59s403__ee9ae8",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.png",
+      "context_images": [
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h08m59s403__ee9ae8",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.png",
+      "context_images": [
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h09m13s554__326b4f",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h09m13s554__326b4f.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h09m13s554__326b4f",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h09m13s554__326b4f.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h09m13s554__326b4f",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h09m13s554__326b4f.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/fri5__5f36d2.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/fri11__8623b1.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/fri7__6fa4ea.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m29s520__fe6f78",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m29s520__fe6f78.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m29s520__fe6f78",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m29s520__fe6f78.png",
+      "context_images": [
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m29s520__fe6f78",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m29s520__fe6f78.png",
+      "context_images": [
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/fri11__8623b1.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m52s062__fe9231",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m52s062__fe9231.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m52s062__fe9231",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m52s062__fe9231.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m52s062__fe9231",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m52s062__fe9231.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/fri6__88a3ee.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m59s609__6c8104",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m59s609__6c8104.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m59s609__6c8104",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m59s609__6c8104.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h10m59s609__6c8104",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h10m59s609__6c8104.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/vlcsnap-2026-10-06-15h09m13s554__326b4f.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h11m06s333__2bfb75",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h11m06s333__2bfb75.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h11m06s333__2bfb75",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h11m06s333__2bfb75.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h11m06s333__2bfb75",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h11m06s333__2bfb75.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h12m31s624__898d7e.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/fri6__88a3ee.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h11m12s563__7857bf",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h11m12s563__7857bf.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h11m12s563__7857bf",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h11m12s563__7857bf.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/fri11__8623b1.jpg",
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h11m12s563__7857bf",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h11m12s563__7857bf.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h56m32s088__28288d.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/fri11__8623b1.jpg",
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+        "context/fri4__6ac2b0.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h12m05s519__5c6b4f",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h12m05s519__5c6b4f",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h12m05s519__5c6b4f",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h12m31s624__898d7e",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h12m31s624__898d7e.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h12m31s624__898d7e",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h12m31s624__898d7e.png",
+      "context_images": [
+        "context/fri9__07a80a.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/fri11__8623b1.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h12m31s624__898d7e",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h12m31s624__898d7e.png",
+      "context_images": [
+        "context/fri9__07a80a.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/fri11__8623b1.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h14m37s868__a67b91",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h14m37s868__a67b91.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h14m37s868__a67b91",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h14m37s868__a67b91.png",
+      "context_images": [
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+        "context/fri8__d5dc39.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h14m37s868__a67b91",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h14m37s868__a67b91.png",
+      "context_images": [
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/fri6__88a3ee.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/vlcsnap-2026-10-06-15h58m44s404__734aeb.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/fri10__e22247.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h46m54s102__6f890d",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h46m54s102__6f890d.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h46m54s102__6f890d",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h46m54s102__6f890d.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/fri11__8623b1.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/fri4__6ac2b0.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h46m54s102__6f890d",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h46m54s102__6f890d.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/fri11__8623b1.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__da02ef.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h10m52s062__fe9231.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg",
+        "context/fri10__e22247.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h47m30s017__e84660",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h47m30s017__e84660.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h47m30s017__e84660",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h47m30s017__e84660.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h47m30s017__e84660",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h47m30s017__e84660.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h12m05s519__5c6b4f.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h48m17s084__9975d3",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h48m17s084__9975d3.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h48m17s084__9975d3",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h48m17s084__9975d3.png",
+      "context_images": [
+        "context/fri2__856002.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h48m17s084__9975d3",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h48m17s084__9975d3.png",
+      "context_images": [
+        "context/fri2__856002.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__1cd4bb.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/fri1__3c02ba.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h54m35s429__2ee372",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h54m35s429__2ee372.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h54m35s429__2ee372",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h54m35s429__2ee372.png",
+      "context_images": [
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/fri11__8623b1.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h54m35s429__2ee372",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h54m35s429__2ee372.png",
+      "context_images": [
+        "context/screenshot-2026-10-06-125726__f38b50.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/fri11__8623b1.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__3a6d4e.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/fri2__856002.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h56m32s088__28288d",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h56m32s088__28288d.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h56m32s088__28288d",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h56m32s088__28288d.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri2__856002.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h56m32s088__28288d",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h56m32s088__28288d.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h08m59s403__ee9ae8.jpg",
+        "context/fri2__856002.jpg",
+        "context/vlcsnap-2026-10-06-15h46m54s102__6f890d.jpg",
+        "context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__8825fd.jpg",
+        "context/a-jackal-fountain-mccombs-thu-oct-28-6-f__36524d.jpg",
+        "context/fri8__d5dc39.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m33s592__95fc9a",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m33s592__95fc9a.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m33s592__95fc9a",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m33s592__95fc9a.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m33s592__95fc9a",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m33s592__95fc9a.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/fri7__6fa4ea.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/vlcsnap-2026-10-06-15h10m29s520__fe6f78.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/vlcsnap-2026-10-06-15h47m30s017__e84660.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/screenshot-2026-10-06-125726__f38b50.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m44s404__734aeb",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m44s404__734aeb.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m44s404__734aeb",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m44s404__734aeb.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m44s404__734aeb",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m44s404__734aeb.png",
+      "context_images": [
+        "context/vlcsnap-2026-10-06-15h58m53s406__73d0b2.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__de9601.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/fri9__07a80a.jpg",
+        "context/vlcsnap-2026-10-06-15h58m33s592__95fc9a.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/vlcsnap-2026-10-06-15h54m35s429__2ee372.jpg",
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/fri11__8623b1.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m53s406__73d0b2",
+      "context_level": "no_context",
+      "prompt_file": "no_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m53s406__73d0b2.png",
+      "context_images": []
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m53s406__73d0b2",
+      "context_level": "medium_context",
+      "prompt_file": "medium_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m53s406__73d0b2.png",
+      "context_images": [
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg"
+      ]
+    },
+    {
+      "scene_id": "vlcsnap-2026-10-06-15h58m53s406__73d0b2",
+      "context_level": "high_context",
+      "prompt_file": "high_context_prompt.txt",
+      "target_image": "input/vlcsnap-2026-10-06-15h58m53s406__73d0b2.png",
+      "context_images": [
+        "context/a-spot-lbj-thompson-sat-nov-13-99-frame__ad1c84.jpg",
+        "context/vlcsnap-2026-10-06-15h48m17s084__9975d3.jpg",
+        "context/vlcsnap-2026-10-06-15h14m37s868__a67b91.jpg",
+        "context/vlcsnap-2026-10-06-15h08m44s818__52d36b.jpg",
+        "context/vlcsnap-2026-10-06-15h10m59s609__6c8104.jpg",
+        "context/fri4__6ac2b0.jpg",
+        "context/vlcsnap-2026-10-06-15h11m06s333__2bfb75.jpg",
+        "context/fri8__d5dc39.jpg",
+        "context/fri10__e22247.jpg",
+        "context/vlcsnap-2026-10-06-15h11m12s563__7857bf.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "scene_id": "a1e6649f7f1d4039989f748f93eb2a16",
+    "model": "gpt-6-astra__no_context",
+    "decision": "wait"
+  },
+  {
+    "scene_id": "a1e6649f7f1d4039989f748f93eb2a16",
+    "model": "gpt-6-astra__medium_context",
+    "decision": "wait"
+  },
+  {
+    "scene_id": "a1e6649f7f1d4039989f748f93eb2a16",
+    "model": "gpt-6-astra__high_context",
+    "decision": "wait"
+  }
+]

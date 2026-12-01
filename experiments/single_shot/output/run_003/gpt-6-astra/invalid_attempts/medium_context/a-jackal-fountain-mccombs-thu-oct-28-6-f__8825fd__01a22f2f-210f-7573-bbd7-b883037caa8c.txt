@@ -1,0 +1,1 @@
+Which image should I assess? I found multiple images in the workspace’s `input` folder, but none is identified as the target. Please provide its filename or attach the image.

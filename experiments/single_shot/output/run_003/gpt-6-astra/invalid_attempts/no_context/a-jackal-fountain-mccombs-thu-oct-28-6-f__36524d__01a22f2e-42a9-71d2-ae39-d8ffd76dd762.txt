@@ -1,0 +1,1 @@
+Please attach the target image so I can choose how the robot should navigate the scene.

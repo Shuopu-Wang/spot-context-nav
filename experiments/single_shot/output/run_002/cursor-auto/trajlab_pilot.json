@@ -1,0 +1,73 @@
+[
+  {
+    "scene_id": "a1e6649f7f1d4039989f748f93eb2a16",
+    "model": "cursor-auto__no_context",
+    "decision": "wait"
+  },
+  {
+    "scene_id": "a1e6649f7f1d4039989f748f93eb2a16",
+    "model": "cursor-auto__medium_context",
+    "decision": "path",
+    "points": [
+      [
+        0.5,
+        0.96
+      ],
+      [
+        0.52,
+        0.82
+      ],
+      [
+        0.55,
+        0.68
+      ],
+      [
+        0.54,
+        0.55
+      ],
+      [
+        0.5,
+        0.45
+      ],
+      [
+        0.46,
+        0.36
+      ],
+      [
+        0.44079,
+        0.30789
+      ]
+    ]
+  },
+  {
+    "scene_id": "a1e6649f7f1d4039989f748f93eb2a16",
+    "model": "cursor-auto__high_context",
+    "decision": "path",
+    "points": [
+      [
+        0.5,
+        0.96
+      ],
+      [
+        0.51,
+        0.82
+      ],
+      [
+        0.52,
+        0.68
+      ],
+      [
+        0.51,
+        0.55
+      ],
+      [
+        0.48,
+        0.42
+      ],
+      [
+        0.44079,
+        0.30789
+      ]
+    ]
+  }
+]

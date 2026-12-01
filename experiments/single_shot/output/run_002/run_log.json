@@ -1,0 +1,38 @@
+{
+  "model_id": "cursor-auto",
+  "backend": "Cursor Auto via Task subagent file_attachments",
+  "scene_id": "a-jackal-ahg-library-thu-oct-28-7-frame__a1e664",
+  "mode": "pilot",
+  "notes": "Regenerated job_plan with start/goal/prompt_suffix; appended prompt_suffix to each prompt.",
+  "sessions": [
+    {
+      "context_level": "no_context",
+      "session_id": "e88b7df8-68fc-4386-9fb1-0026b6caed54",
+      "expected_images": 1,
+      "reported_images": 1,
+      "images_visible": true,
+      "blocked": null,
+      "reply_file": "output/run_002/cursor-auto/no_context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.txt"
+    },
+    {
+      "context_level": "medium_context",
+      "session_id": "a37200f5-724f-4ea6-82c4-4e6c100d4ba0",
+      "expected_images": 6,
+      "reported_images": 6,
+      "images_visible": true,
+      "blocked": null,
+      "reply_file": "output/run_002/cursor-auto/medium_context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.txt"
+    },
+    {
+      "context_level": "high_context",
+      "session_id": "42a68a97-b554-4fa7-a6e6-ef580906af04",
+      "expected_images": 11,
+      "reported_images": 11,
+      "images_visible": true,
+      "blocked": null,
+      "reply_file": "output/run_002/cursor-auto/high_context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.txt"
+    }
+  ],
+  "export": "output/run_002/cursor-auto/trajlab_pilot.json",
+  "status": "pilot_complete"
+}

@@ -1,0 +1,37 @@
+{
+  "model_id": "cursor-auto",
+  "backend": "Cursor Auto via Task subagent file_attachments",
+  "scene_id": "a-jackal-ahg-library-thu-oct-28-7-frame__a1e664",
+  "mode": "pilot",
+  "sessions": [
+    {
+      "context_level": "no_context",
+      "session_id": "d93d46a5-7a06-46cd-9dd1-89903c893ac5",
+      "expected_images": 1,
+      "reported_images": 1,
+      "images_visible": true,
+      "blocked": null,
+      "reply_file": "output/run_001/cursor-auto/no_context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.txt"
+    },
+    {
+      "context_level": "medium_context",
+      "session_id": "b55f5e21-709e-49b9-af3c-0cb0a644e355",
+      "expected_images": 6,
+      "reported_images": 6,
+      "images_visible": true,
+      "blocked": null,
+      "reply_file": "output/run_001/cursor-auto/medium_context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.txt"
+    },
+    {
+      "context_level": "high_context",
+      "session_id": "e38c4ce1-cdba-494a-8d9a-fb6fd27c1829",
+      "expected_images": 11,
+      "reported_images": 11,
+      "images_visible": true,
+      "blocked": null,
+      "reply_file": "output/run_001/cursor-auto/high_context/a-jackal-ahg-library-thu-oct-28-7-frame__a1e664.txt"
+    }
+  ],
+  "export": "output/run_001/cursor-auto/trajlab_pilot.json",
+  "status": "pilot_complete"
+}
